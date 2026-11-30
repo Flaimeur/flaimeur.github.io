@@ -1,4 +1,4 @@
-// Généré automatiquement par fetch_rss.py — 29/11/2026 à 23:51 UTC
+// Généré automatiquement par fetch_rss.py — 30/11/2026 à 07:21 UTC
 window.veilleData = `
             <div class="stage-card animate-on-scroll" style="margin-bottom: 20px; opacity: 1;">
                 <div class="stage-header">
